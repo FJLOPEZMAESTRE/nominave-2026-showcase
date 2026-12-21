@@ -2,7 +2,7 @@
 
 Aplicación web empresarial de gestión de nómina, pasivos laborales y obligaciones parafiscales adaptada a la **normativa laboral y tributaria venezolana vigente en 2026**, diseñada bajo el sistema de diseño **SAP Fiori Horizon** (Morning & Evening Horizon).
 
-> **[Ver Demo Interactiva en Vivo]([https://TU-ENLACE-DE-VERCEL.vercel.app](https://nominave-2026.vercel.app/))**  
+> **[Ver Demo Interactiva en Vivo](https://nominave-2026.vercel.app/)**  
 > *(Incluye datos de prueba precargados y sincronización en vivo con la tasa oficial del BCV).*
 
 ---
